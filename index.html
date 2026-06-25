@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support – Final Script AI</title>
+    <style>
+        :root {
+            --primary: #5856D6;
+            --primary-dark: #3D3BAA;
+            --bg: #FFFFFF;
+            --bg-soft: #F5F5F7;
+            --text: #1D1D1F;
+            --text-secondary: #6E6E73;
+            --border: #E5E5EA;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: var(--text); background: var(--bg); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+        header { background: linear-gradient(135deg, #5856D6 0%, #AF52DE 100%); color: white; text-align: center; padding: 60px 20px 50px; }
+        .app-icon { width: 80px; height: 80px; background: rgba(255,255,255,0.2); border-radius: 20px; display: inline-flex; align-items: center; justify-content: center; font-size: 40px; margin-bottom: 16px; }
+        header h1 { font-size: 2rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 4px; }
+        header p { font-size: 1.1rem; opacity: 0.9; }
+        .badge { display: inline-block; background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.3); border-radius: 20px; padding: 4px 14px; font-size: 0.8rem; margin-top: 12px; font-weight: 500; }
+        nav { background: var(--bg-soft); border-bottom: 1px solid var(--border); padding: 12px 20px; text-align: center; }
+        nav a { color: var(--primary); text-decoration: none; font-size: 0.9rem; font-weight: 500; }
+        nav a:hover { text-decoration: underline; }
+        .container { max-width: 720px; margin: 0 auto; padding: 40px 20px 60px; }
+        h2 { font-size: 1.4rem; font-weight: 700; margin-top: 36px; margin-bottom: 12px; letter-spacing: -0.01em; }
+        h2:first-of-type { margin-top: 0; }
+        p, li { font-size: 1rem; color: var(--text-secondary); line-height: 1.7; }
+        ul { padding-left: 20px; margin-bottom: 16px; }
+        li { margin-bottom: 8px; }
+        .faq-item { background: var(--bg-soft); border: 1px solid var(--border); border-radius: 12px; padding: 20px 24px; margin: 12px 0; }
+        .faq-item h3 { font-size: 1.05rem; font-weight: 600; margin-bottom: 8px; color: var(--text); }
+        .faq-item p { font-size: 0.92rem; }
+        .contact-box { background: linear-gradient(135deg, #EDE7F6 0%, #D1C4E9 100%); border-radius: 12px; padding: 24px; margin-top: 32px; text-align: center; }
+        .contact-box h3 { font-size: 1.1rem; margin-bottom: 8px; color: var(--primary-dark); }
+        .contact-box a { color: var(--primary); font-weight: 600; font-size: 1.05rem; text-decoration: none; }
+        .contact-box a:hover { text-decoration: underline; }
+        footer { text-align: center; padding: 32px 20px; color: var(--text-secondary); font-size: 0.85rem; border-top: 1px solid var(--border); }
+        footer a { color: var(--primary); text-decoration: none; }
+        @media (max-width: 600px) { header { padding: 40px 16px 36px; } header h1 { font-size: 1.6rem; } .container { padding: 28px 16px 48px; } h2 { font-size: 1.25rem; } }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="app-icon">🎬</div>
+    <h1>Final Script AI</h1>
+    <p>Support &amp; FAQ</p>
+    <div class="badge">by Alpha Elite Holdings Inc.</div>
+</header>
+
+<nav>
+    <a href="https://mvalasek77-droid.github.io/finalscript-ai-privacy/">Privacy Policy &rarr;</a>
+</nav>
+
+<div class="container">
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+        <h3>How do I connect my Anthropic API key?</h3>
+        <p>Go to Settings &rarr; AI &rarr; Paste API Key. Your key is stored in the iOS Keychain (encrypted, device-only). Get a key at console.anthropic.com. The AI features (Continue Scene, Punch Up Dialogue, Coverage Notes, etc.) won't work until you add a key, but the app runs in demo mode so you can explore everything.</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>What's the difference between Free and Pro?</h3>
+        <p>Free: unlimited projects, full editor, beat board, Fountain import/export, and 10 AI assists per month. Pro ($24.99/year): unlimited AI assists, Final Draft (.fdx) export, PDF export, production revisions (WGA color order, locked pages), and character bible with voice checks.</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>Does my screenplay leave my device?</h3>
+        <p>No. Your screenplays are stored locally in the app's Documents directory. When you use an AI feature, only the selected text is sent directly to Anthropic's API using your own key — it doesn't pass through any server we control. Finished exports (Fountain, FDX, PDF) are generated on-device.</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>Can I use the app without an API key?</h3>
+        <p>Yes! The app runs in demo mode — all the formatting, beat board, outline, stats, and export tools work without an API key. AI features will show sample responses so you can see how they work.</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>How do I export to Final Draft or PDF?</h3>
+        <p>Open a screenplay, tap the export/share icon, then choose Final Draft (.fdx), Fountain (.fountain), or PDF. PDF and FDX export require Pro. Fountain export is free.</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>How do production revisions work?</h3>
+        <p>Pro unlocks production revisions: lock pages, add revision marks in WGA color order (blue, pink, yellow, green, goldenrod, buff), and generate revision drafts. Tap the revisions icon in the editor to start.</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>My AI request returned an error. What happened?</h3>
+        <p>The most common causes: (1) your API key is invalid or expired — get a new one at console.anthropic.com; (2) you've hit your Anthropic usage limit — check your billing page; (3) network issue — make sure you're online. The app shows a specific error message for each case.</p>
+    </div>
+
+    <div class="faq-item">
+        <h3>How do I restore my Pro subscription on a new device?</h3>
+        <p>Go to Settings &rarr; tap Restore. Your App Store purchase is linked to your Apple ID and will carry over.</p>
+    </div>
+
+    <h2>Need More Help?</h2>
+    <p>If you couldn't find what you need above, reach out and we'll get back to you as soon as possible.</p>
+
+    <div class="contact-box">
+        <h3>Mike Valasek / Alpha Elite Holdings Inc.</h3>
+        <p>Email: <a href="mailto:support@mikevalasek.com">support@mikevalasek.com</a></p>
+    </div>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Alpha Elite Holdings Inc. All rights reserved.</p>
+    <p style="margin-top: 8px;">
+        <a href="https://mvalasek77-droid.github.io/finalscript-ai-privacy/">Privacy Policy</a>
+    </p>
+</footer>
+
+</body>
+</html>
